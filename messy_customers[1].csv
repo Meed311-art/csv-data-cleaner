@@ -1,0 +1,9 @@
+name,email,phone,country
+  john doe ,JOHN.DOE@Email.com,123-456,Morocco
+Jane SMITH,jane.smith@email.com , 987654 ,france
+john doe,JOHN.DOE@Email.com,123-456,Morocco
+,noemail@nowhere.com,,spain
+Ali  Ben,ALI.BEN@MAIL.COM,555-000,Morocco
+Sara Lopez,,111222,Mexico
+   ,   ,   ,
+Sara Lopez,sara.lopez@mail.com,111222,Mexico
